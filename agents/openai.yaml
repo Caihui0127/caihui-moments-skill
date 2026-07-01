@@ -1,0 +1,4 @@
+interface:
+  display_name: "彩卉朋友圈 Skill"
+  short_description: "蒸馏彩卉朋友圈素材并持续更新写作规则"
+  default_prompt: "Use $caihui-moments-skill to absorb new WeChat-moments素材, classify it, and update the Skill instead of writing a final post."
